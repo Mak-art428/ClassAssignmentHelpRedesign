@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}My Profile - Class Assignment Help{% endblock %}
+
+{% block content %}
+    <h2>My Profile</h2>
+
+    <p><strong>Name:</strong> {{ customer.name }}</p>
+    <p><strong>Email:</strong> {{ customer.email }}</p>
+    <p><strong>Contact Number:</strong> {{ customer.contact_number }}</p>
+
+    <a href="{% url 'home' %}">Back to Home</a>
+{% endblock %}

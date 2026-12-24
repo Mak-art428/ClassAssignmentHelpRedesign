@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Payment Status{% endblock %}
+
+{% block content %}
+    <h2>Payment Submitted Successfully!</h2>
+
+    <p>Your payment details have been saved.</p>
+    <p>Payment status: Pending</p>
+
+    <a href="{% url 'home' %}">Back to Home</a>
+{% endblock %}

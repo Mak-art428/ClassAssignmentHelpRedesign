@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Create Assignment Order{% endblock %}
+
+{% block content %}
+    <h2>Create Assignment Order</h2>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit">Submit Order</button>
+    </form>
+{% endblock %}

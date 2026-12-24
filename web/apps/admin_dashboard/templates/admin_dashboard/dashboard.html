@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+    <h2>Admin Dashboard</h2>
+
+    <div>
+        <h3>Total Customers</h3>
+        <p>{{ total_customers }}</p>
+    </div>
+
+    <div>
+        <h3>Total Orders</h3>
+        <p>{{ total_orders }}</p>
+    </div>
+
+    <h3>Management</h3>
+    <ul>
+        <li><a href="{% url 'admin:index' %}">Manage Customers and Orders</a></li>
+    </ul>
+{% endblock %}

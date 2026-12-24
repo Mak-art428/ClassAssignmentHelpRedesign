@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block title %}My Orders{% endblock %}
+
+{% block content %}
+    <h2>My Assignment Orders</h2>
+
+    {% if orders %}
+        {% for order in orders %}
+            <div>
+                <h3>{{ order.assignment_title }}</h3>
+                <p><strong>Subject:</strong> {{ order.subject }}</p>
+                <p><strong>Description:</strong> {{ order.description }}</p>
+                <p><strong>Deadline:</strong> {{ order.deadline }}</p>
+                <p><strong>Status:</strong> {{ order.status }}</p>
+                <hr>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>You have not submitted any orders yet.</p>
+    {% endif %}
+{% endblock %}
