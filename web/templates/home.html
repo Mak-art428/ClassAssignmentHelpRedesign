@@ -3,6 +3,86 @@
 {% block title %}Home - Class Assignment Help{% endblock %}
 
 {% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Get Professional Assignment Help</h1>
+    <p>Make your academic journey easier with quality assignment assistance.</p>
+    <a href="{% url 'register' %}" class="btn">Get Started</a>
+    <a href="{% url 'login' %}" class="btn">Login</a>
+    <a href="{% url 'services' %}" class="btn">Explore Services</a>
+    <a href="{% url 'create_order' %}" class="btn">Submit an Order</a>
+</section>
+
+<!-- Introduction -->
+<section class="intro">
     <h2>Welcome to Class Assignment Help</h2>
-    <p>Get help with your assignments and learning.</p>
+    <p>We help students understand their assignments and get academic support through our services.</p>
+</section>
+
+<!-- Services -->
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+        <h3>Assignment Help</h3>
+        <p>Get assistance with your academic assignments.</p>
+    </div>
+    <div class="service-box">
+        <h3>Project Help</h3>
+        <p>Get guidance with academic projects.</p>
+    </div>
+    <div class="service-box">
+        <h3>Research Support</h3>
+        <p>Get help with research and study material.</p>
+    </div>
+    <a href="{% url 'services' %}">View All Services</a>
+</section>
+
+<!-- Benefits -->
+<section class="benefits">
+    <h2>Why Choose Us?</h2>
+    <ul>
+        <li>Easy online order submission</li>
+        <li>Simple customer registration</li>
+        <li>Organized assignment management</li>
+        <li>Dedicated customer support</li>
+    </ul>
+</section>
+
+<!-- Process -->
+<section class="process">
+    <h2>How It Works</h2>
+    <p>1. Register your account.</p>
+    <p>2. Submit your assignment details.</p>
+    <p>3. Track your order status.</p>
+    <p>4. Get assistance with your assignment.</p>
+</section>
+
+<!-- Pricing -->
+<section class="pricing">
+    <h2>Affordable Pricing</h2>
+    <p>Explore our services and check the available pricing details.</p>
+    <a href="{% url 'services' %}" class="btn">View Services & Pricing</a>
+</section>
+
+<!-- FAQs -->
+<section class="faqs">
+    <h2>Frequently Asked Questions</h2>
+    <h3>How can I submit an assignment?</h3>
+    <p>Register or log in and submit your assignment through the order form.</p>
+
+    <h3>How can I check my order?</h3>
+    <p>Log in to your account and visit the My Orders section.</p>
+
+    <h3>How can I contact support?</h3>
+    <p>Visit our Contact Us page and submit your enquiry.</p>
+</section>
+
+<!-- Contact CTA -->
+<section class="contact-cta">
+    <h2>Need Help?</h2>
+    <p>Contact us for more information about our services.</p>
+    <a href="{% url 'contact' %}" class="btn">Contact Us</a>
+</section>
+
 {% endblock %}
